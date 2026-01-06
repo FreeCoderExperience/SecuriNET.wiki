@@ -2,7 +2,26 @@
 
 - [Installation](https://github.com/FreeCoderExperience/SecuriNET/#installation)
 - [Frequently Asked Questions](https://github.com/FreeCoderExperience/SecuriNET/#faq)
-- [Contributions](https://github.com/FreeCoderExperience/SecuriNET/#contributors)
+- [Contributors](https://github.com/FreeCoderExperience/SecuriNET/#contributors)
 - [Report a Bug](https://github.com/FreeCoderExperience/SecuriNET/issues)
 - [Discussions](https://github.com/FreeCoderExperience/SecuriNET/discussions)
 - [License](https://github.com/FreeCoderExperience/SecuriNET/#license)
+
+## SecuriNET Features
+The **_latest features_** will be toward the **_end_**.
+
+[__Connection Monitoring__](Connection-Monitoring)
+
+[__Firewall Management__](Firewall-Management)
+
+[__Port & Service Awareness__](Port-and-Service-Awareness)
+
+[__Remote Access Control__](Remote-Access-Control)
+
+[__System & Network Insights__](System-and-Network-Insights)
+
+[__Update Management__](Update-Management)
+
+[__Customizable Interface__](Customizable-Interface)
+
+[__Event Logging & Incident Response__](Event-Logging-and-Incident-Response)
