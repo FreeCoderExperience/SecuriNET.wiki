@@ -1,5 +1,9 @@
 <a href="https://github.com/FreeCoderExperience/SecuriNET">
-  <img src="https://raw.githubusercontent.com/FreeCoderExperience/SecuriNET/main/images/logotransparentv1.png" alt="SecuriNET" width="300">
+  <picture>
+    <source srcset="https://raw.githubusercontent.com/FreeCoderExperience/SecuriNET/main/images/logotransparentv1-300.png" media="(prefers-color-scheme: dark)">
+    <source srcset="https://raw.githubusercontent.com/FreeCoderExperience/SecuriNET/main/images/logotransparentv2-300.png" media="(prefers-color-scheme: light)">
+    <img src="https://raw.githubusercontent.com/FreeCoderExperience/SecuriNET/main/images/logotransparentv1-300.png" alt="SecuriNET" width="300">
+  </picture>
 </a>
 
 # __📚 Documentation__
